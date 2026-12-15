@@ -1,2 +1,1 @@
-// Fill in the Supabase Project URL and PUBLIC publishable key only.
-window.POLL_CONFIG = { url: '', key: '' };
+window.POLL_CONFIG = { url: 'https://qzvpinmmndhtkjuflgmg.supabase.co', key: 'sb_publishable_yLIiUNzNthqbIEwNYPeG0g_qt4nhq38' };
